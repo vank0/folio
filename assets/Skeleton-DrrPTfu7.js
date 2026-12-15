@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-LKYXHABd.js";var t=e();function n({lines:e=4}){return(0,t.jsx)(`div`,{className:`skeleton`,"aria-hidden":`true`,children:Array.from({length:e},(e,n)=>(0,t.jsx)(`span`,{style:{width:`${[100,96,99,91,97,62][n%6]}%`}},n))})}export{n as t};

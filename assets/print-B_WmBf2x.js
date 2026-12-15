@@ -1,0 +1,1 @@
+function e(e){e&&(e.classList.add(`print-this`),document.body.classList.add(`print-one`),addEventListener(`afterprint`,()=>(e.classList.remove(`print-this`),document.body.classList.remove(`print-one`)),{once:!0}),print())}export{e as t};

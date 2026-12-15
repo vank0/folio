@@ -1,0 +1,1 @@
+import{t as e}from"./react-DlmbjZJV.js";var t=e();function n(e,n,r=[]){let[i,a]=(0,t.useState)({data:n}),[o,s]=(0,t.useState)(0);return(0,t.useEffect)(()=>{if(n!==void 0&&o===0)return;let t=new AbortController;return e(t.signal).then(e=>t.signal.aborted||a({data:e}),e=>t.signal.aborted||a({error:e})),()=>t.abort()},[o,...r]),{...i,retry:()=>{a({}),s(e=>e+1)}}}export{n as t};
